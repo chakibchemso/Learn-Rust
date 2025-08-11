@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="TranslationProjectSettings">
+    <option name="structureTranslation">
+      <map>
+        <entry key="French">
+          <value>
+            <map>
+              <entry key="1003947841" value="Définir des modules  " />
+              <entry key="1005120038" value="Capturer l'environnement avec des fermetures  " />
+              <entry key="1008144825" value="Options  " />
+              <entry key="1008215558" value="Erreurs irrécupérables avec panic  " />
+              <entry key="1017917019" value="Possession et fonctions  " />
+              <entry key="1022919" value="À propos  " />
+              <entry key="102681658" value="Boucles Conditionnelles avec while  " />
+              <entry key="1030673590" value="Lire les Éléments des Vecteurs  " />
+              <entry key="1032215800" value="Un exemple : Manipuler des rectangles  " />
+              <entry key="103435" value="Introduction  " />
+              <entry key="103436" value="Concepts de programmation courants  " />
+              <entry key="103437" value="Comprendre Ownership  " />
+              <entry key="103438" value="Modules  " />
+              <entry key="103439" value="Collections courantes  " />
+              <entry key="103440" value="Gestion des erreurs  " />
+              <entry key="103441" value="Écriture de tests automatisés  " />
+              <entry key="103443" value="Concurrency sans crainte  " />
+              <entry key="1041955187" value="Tâche : Seul à la maison au jour X  " />
+              <entry key="1052050764" value="Tâche : Utiliser Cow  " />
+              <entry key="1062999995" value="Abandonner un Vecteur Supprime Ses Éléments  " />
+              <entry key="1063411002" value="  Étape 1 : Créer une bibliothèque de conteneurs  " />
+              <entry key="1063472546" value="Résumé  " />
+              <entry key="1075475553" value="Le type Slice  " />
+              <entry key="1082489777" value="Tâche : Liaison de variable mutable  " />
+              <entry key="1088634202" value="Déplacement de possession  " />
+              <entry key="1101470788" value="Références et Emprunt  " />
+              <entry key="1103094598" value="Indexer dans les Chaînes  " />
+              <entry key="1104571135" value="Organisation des tests  " />
+              <entry key="1109559119" value="Utiliser des chemins imbriqués pour simplifier de grandes listes use  " />
+              <entry key="1122471425" value="Tâche : Plus de Fruits  " />
+              <entry key="1139014416" value="Traits  " />
+              <entry key="1139107079" value="Chaînes de caractères  " />
+              <entry key="1158989440" value="Enums avec données et méthodes  " />
+              <entry key="1170207296" value="Utiliser un Enum pour Stocker Plusieurs Types  " />
+              <entry key="117319845" value="Implémentations par défaut  " />
+              <entry key="117677279" value="Structs, Methods, Enums, et Pattern Matching  " />
+              <entry key="1178252390" value="Mettre à jour une Table de Hachage  " />
+              <entry key="1182204989" value="Tâche : Construire une chaîne à partir de littéraux  " />
+              <entry key="118579404" value="Les motifs qui correspondent aux valeurs  " />
+              <entry key="1187875855" value="Dans les définitions d'énumérations  " />
+              <entry key="1194068906" value="Tâche : Somme de tous les nombres  " />
+              <entry key="1206777257" value="Tâche : Transformateur de Chaîne  " />
+              <entry key="1207641964" value="Tâche : Utiliser Clippy comme analyseur externe  " />
+              <entry key="1211407258" value="La différence entre macros et fonctions  " />
+              <entry key="1221363942" value="Macros procédurales  " />
+              <entry key="1226511802" value="Tâche : Spécifier les durées de vie  " />
+              <entry key="1229838964" value="Tâche : Génériques dans les vecteurs  " />
+              <entry key="1233134621" value="Limites de la propagation des erreurs  " />
+              <entry key="1238203014" value="Tâche : Gérer des Conditions  " />
+              <entry key="1241628924" value="Ajouter des fonctionnalités utiles avec des traits dérivés  " />
+              <entry key="1247971863" value="Introduction  " />
+              <entry key="1248325419" value="Tâche : Liaison de motif  " />
+              <entry key="1250347958" value="Références mutables  " />
+              <entry key="1251966206" value="Code sans duplications  " />
+              <entry key="1255575778" value="Tâche : Nouvelle liaison de variable  " />
+              <entry key="1263873041" value="Définir des méthodes  " />
+              <entry key="1273186527" value="Tâche : Plus d'exclamations avec argument mutable  " />
+              <entry key="1278020830" value="Autres tranches  " />
+              <entry key="1278934357" value="Tâche : Erreurs avancées  " />
+              <entry key="1280981416" value="Tâche : Utiliser une Box  " />
+              <entry key="1287727310" value="Le Type Tuple  " />
+              <entry key="129748376" value="Introduction  " />
+              <entry key="1302427131" value="Utiliser Result dans les tests  " />
+              <entry key="1319742354" value="Tâche : From et Into  " />
+              <entry key="1320752604" value="Attendre que tous les threads se terminent en utilisant des join Handles  " />
+              <entry key="1322962627" value="Tâche : Compter les Cellules Typées  " />
+              <entry key="1328927593" value="Caractères  " />
+              <entry key="1339655377" value="Annotations de durée de vie dans les définitions de méthode  " />
+              <entry key="1342026890" value="Syntaxe d’annotation de durée de vie  " />
+              <entry key="1360966972" value="Définir un Enum  " />
+              <entry key="1363000490" value="Tâche : Jouer avec les structures de couleur  " />
+              <entry key="1366760111" value="L’API de Mutex&lt;T&gt;  " />
+              <entry key="13781750" value="Tests unitaires  " />
+              <entry key="1384085479" value="Tâche : Envoyer des colis  " />
+              <entry key="1386464393" value="Closures  " />
+              <entry key="1399825717" value="Tranches de chaînes comme paramètres  " />
+              <entry key="140075486" value="Motifs génériques et l’espace réservé _  " />
+              <entry key="1412601441" value="Tâche : Boucler sur un vecteur avec des itérateurs  " />
+              <entry key="14132382" value="Introduction  " />
+              <entry key="1425215109" value="Penser en termes de durées de vie  " />
+              <entry key="1435206826" value="Exemple : sort_by_key  " />
+              <entry key="1439756218" value="Tâche : Utiliser Rc  " />
+              <entry key="1443937835" value="Tâche : Refactoring d'Extraction de Méthode  " />
+              <entry key="1462131015" value="Tâche : Implémenter Match  " />
+              <entry key="1474234055" value="Faire correspondre différents types d'erreurs  " />
+              <entry key="1485410654" value="Propager les erreurs  " />
+              <entry key="1492647473" value="Types à virgule flottante  " />
+              <entry key="1493926514" value="Mettre à Jour une Chaîne  " />
+              <entry key="1494553809" value="Performances du code avec des génériques  " />
+              <entry key="150081369" value="Créer des instances à partir d'autres instances  " />
+              <entry key="1501351139" value="L'opérateur glob  " />
+              <entry key="1520360038" value="Opérations numériques  " />
+              <entry key="1520701026" value="Tâche : Tranche d'été  " />
+              <entry key="1532293599" value="Introduction  " />
+              <entry key="153461655" value="Résumé  " />
+              <entry key="1540602084" value="Introduction  " />
+              <entry key="1543446132" value="Tâche : Unifier les durées de vie  " />
+              <entry key="1546402481" value="Références pendantes  " />
+              <entry key="1547325545" value="Parcourir des Plages  " />
+              <entry key="155430219" value="Résumé  " />
+              <entry key="1560212004" value="Types entiers  " />
+              <entry key="1561432353" value="Tâche : Mise à jour des structures  " />
+              <entry key="1566817461" value="Tâche : Joindre tous les handles  " />
+              <entry key="1584139616" value="Tâche : Donner une valeur  " />
+              <entry key="1585635681" value="Tâche : Temps pour vérifier l'heure  " />
+              <entry key="1601634575" value="Le Enum Option  " />
+              <entry key="1608065847" value="Utilisation de closures capturant leur environnement  " />
+              <entry key="1612359634" value="Paramètres de fonction  " />
+              <entry key="1635707965" value="Les littéraux de chaînes sont des tranches  " />
+              <entry key="1638014521" value="Macros de type attribut  " />
+              <entry key="1640360030" value="Parcourir un Tableau avec for  " />
+              <entry key="1652339224" value="Répétitions  " />
+              <entry key="1659063000" value="Tâche : Construire une Table de Scores  " />
+              <entry key="1659920785" value="Similitudes entre RefCell&lt;T&gt;/Rc&lt;T&gt; et Mutex&lt;T&gt;/Arc&lt;T&gt;  " />
+              <entry key="1668714188" value="Correction de la fonction largest avec des bornes de trait  " />
+              <entry key="1672793953" value="Tâche : Vec Trait  " />
+              <entry key="1674870019" value="Types de données de base  " />
+              <entry key="167581962" value="Méthodes avec plus de paramètres  " />
+              <entry key="1675857666" value="Tâche : Comparer les licences  " />
+              <entry key="1675895729" value="Comment écrire une macro derive personnalisée  " />
+              <entry key="167626233" value="Annotations de durée de vie dans les signatures des fonctions  " />
+              <entry key="1679218659" value="Tâche : Tester une fonction  " />
+              <entry key="1693829952" value="Définir et initialiser des structures  " />
+              <entry key="1696297721" value="Portées des références  " />
+              <entry key="1711068755" value="Tâche : Tuples : Cloner ou Copier  " />
+              <entry key="171279379" value="Tâche : Compter la progression  " />
+              <entry key="1715928876" value="Un raccourci pour propager les erreurs  " />
+              <entry key="1716390043" value="Comment écrire des tests  " />
+              <entry key="172074781" value="Réexporter des noms avec pub use  " />
+              <entry key="1740475492" value="Appeler des méthodes sans implémentations par défaut  " />
+              <entry key="1747181674" value="Utilisation de bornes de trait pour implémenter des méthodes conditionnellement  " />
+              <entry key="1750337792" value="Résumé  " />
+              <entry key="1765755974" value="Tâche : La dernière revanche des exclamations  " />
+              <entry key="178354253" value="Tâche : Vérifier Clippy pour Option  " />
+              <entry key="1791335948" value="  Étape 2 : Définir une macro procédurale  " />
+              <entry key="1793779890" value="Sous-modules dans les tests d'intégration  " />
+              <entry key="1813800728" value="Fonctions associées et plusieurs blocs impl  " />
+              <entry key="182522575" value="Utilisation du passage de messages pour transférer des données entre threads  " />
+              <entry key="1835671940" value="Déplacement des valeurs capturées hors de la fermeture et les traits Fn  " />
+              <entry key="1839621434" value="Tâche : Allumer ou éteindre la lampe  " />
+              <entry key="1844598899" value="Fonctions avec Valeurs de Retour  " />
+              <entry key="1856808445" value="Tâche : AsRef et AsMut  " />
+              <entry key="1858915795" value="Types de la bibliothèque standard  " />
+              <entry key="1861856979" value="Tâche : Filtrer une séquence avec une clôture  " />
+              <entry key="1867339050" value="Créer une Nouvelle Chaîne de Caractères  " />
+              <entry key="1868258931" value="Qu'est-ce que la propriété  " />
+              <entry key="1868862068" value="Tâche : Ouvriers dans le moteur  " />
+              <entry key="1874946640" value="Les correspondances sont exhaustives  " />
+              <entry key="1885200339" value="Créer un canal  " />
+              <entry key="1888952635" value="Éditeur  " />
+              <entry key="1890423352" value="Fournir de nouveaux noms avec le mot-clé as  " />
+              <entry key="1896705691" value="Structures avec Méthodes  " />
+              <entry key="1896801178" value="Portée des Variables  " />
+              <entry key="1900601419" value="Tâche : Mettre la première lettre en majuscule  " />
+              <entry key="1930581512" value="Types de données génériques  " />
+              <entry key="1930688254" value="Le Type String  " />
+              <entry key="1940319211" value="Introduction  " />
+              <entry key="1942191630" value="Rendre Structs et Enums publics  " />
+              <entry key="1951157774" value="Résumé  " />
+              <entry key="1954047515" value="Tâche : Explorer les Portées  " />
+              <entry key="1956449750" value="Vue du cours  " />
+              <entry key="1960065281" value="Possession multiple avec plusieurs threads  " />
+              <entry key="196849707" value="Comptage atomique des références avec `Arc&lt;T&gt;`  " />
+              <entry key="1985306464" value="Tâche : Ordre des références  " />
+              <entry key="1988667765" value="Annotations de durée de vie dans les définitions de structure  " />
+              <entry key="1990277744" value="Partager un Mutex&lt;T&gt; entre plusieurs threads  " />
+              <entry key="1993093923" value="Utilisation de threads pour exécuter du code simultanément  " />
+              <entry key="1994784250" value="Introduction  " />
+              <entry key="1997020243" value="Mettre à jour un Vector  " />
+              <entry key="1998373859" value="Tâche : Qui possède l'Anneau Unique ?  " />
+              <entry key="2000427279" value="Implémenter un trait pour un type  " />
+              <entry key="2005165709" value="Dans les définitions de structures  " />
+              <entry key="2006086218" value="Définir un trait  " />
+              <entry key="201498006" value="Correspondance avec Option  " />
+              <entry key="2020766232" value="Dans les définitions de fonctions  " />
+              <entry key="2026098198" value="Référence rapide  " />
+              <entry key="2029461687" value="L’opérateur Match" />
+              <entry key="2033370164" value="Pointeurs intelligents  " />
+              <entry key="2039994672" value="Accéder aux Valeurs dans une Table de Hachage  " />
+              <entry key="2041311681" value="Tests d'intégration  " />
+              <entry key="2043683507" value="Tuples et Tableaux  " />
+              <entry key="2059088948" value="Introduction  " />
+              <entry key="2059988272" value="Envoyer des valeurs  " />
+              <entry key="2062649995" value="Test sur les Variables, Fonctions et Conditions  " />
+              <entry key="2064596125" value="Tâche : Activer l'analyseur externe  " />
+              <entry key="2067250722" value="Prévenir les références pendantes avec les durées de vie  " />
+              <entry key="2072067615" value="Hashmaps  " />
+              <entry key="208184793" value="Tâche : Implémenter FromStr  " />
+              <entry key="2085492098" value="Tâche : Durées de vie pour les structs avec références  " />
+              <entry key="2086883187" value="Tranches de chaînes  " />
+              <entry key="2088741185" value="Tâche : Comprendre les types  " />
+              <entry key="2123538987" value="Types génériques, Traits, et Lifetime  " />
+              <entry key="2130917215" value="Tâche : Type constant  " />
+              <entry key="2132519648" value="Tâche : Le retour des exclamations  " />
+              <entry key="2135250668" value="Macros déclaratives avec macro_rules!  " />
+              <entry key="213737535" value="Utiliser if dans une Déclaration let  " />
+              <entry key="2142854428" value="Introduction  " />
+              <entry key="219173847" value="Introduction  " />
+              <entry key="225553404" value="Combinaison de types génériques  " />
+              <entry key="247415491" value="Résumé" />
+              <entry key="250421919" value="Créer plusieurs producteurs en clonant l'émetteur  " />
+              <entry key="257982860" value="Macros procédurales pour générer du code à partir d’attributs  " />
+              <entry key="262040317" value="Conversions de type  " />
+              <entry key="264790944" value="If Let  " />
+              <entry key="265159969" value="Refactorisation avec des tuples  " />
+              <entry key="270124130" value="Durée de vie : Sortie du champ d’application  " />
+              <entry key="271619" value="Commencer  " />
+              <entry key="271620" value="Variables  " />
+              <entry key="271622" value="Fonctions  " />
+              <entry key="271624" value="Conditions  " />
+              <entry key="271626" value="Modules  " />
+              <entry key="271627" value="Macros déclaratives  " />
+              <entry key="271631" value="Gestion des erreurs  " />
+              <entry key="271632" value="Exécution et organisation des tests  " />
+              <entry key="271634" value="Itérateurs  " />
+              <entry key="274275577" value="Valeurs Enum avec des données  " />
+              <entry key="275727399" value="Introduction aux erreurs  " />
+              <entry key="28112392" value="Tâche : Changer de type  " />
+              <entry key="285778180" value="Tâche : Plus d'exclamations sans argument  " />
+              <entry key="291828379" value="Itérer sur les Valeurs d'un Vecteur  " />
+              <entry key="296701909" value="Exemple : unwrap_or_else  " />
+              <entry key="297625680" value="Élision des durées de vie  " />
+              <entry key="303501042" value="Introduction  " />
+              <entry key="311737426" value="Itérer sur les Chaînes  " />
+              <entry key="318636675" value="Tâche : Options dans le pattern matching  " />
+              <entry key="319957584" value="Méthodes qui produisent d'autres itérateurs  " />
+              <entry key="328918674" value="Durées de vie génériques dans les fonctions  " />
+              <entry key="333362320" value="Tester l'égalité avec les macros assert_eq et assert_ne  " />
+              <entry key="337862672" value="Tâche : Implémenter un trait  " />
+              <entry key="346426210" value="Créer une Nouvelle Table de Hachage  " />
+              <entry key="347744254" value="Renvoi de types qui implémentent des traits  " />
+              <entry key="352316978" value="Tâche : Vérifier plus de suggestions de Clippy  " />
+              <entry key="353808836" value="Commencer des chemins relatifs avec super  " />
+              <entry key="363683846" value="Tâche : Plus d'exclamations  " />
+              <entry key="378872250" value="Tâche : Délivrer des messages complexes  " />
+              <entry key="383808174" value="Tâche : Plus d'exclamations 2  " />
+              <entry key="386507872" value="Tâche : Traiter Quelques Chaînes  " />
+              <entry key="393564051" value="Découper les Chaînes  " />
+              <entry key="400448326" value="Refactorisation avec des structures : Ajouter plus de sens  " />
+              <entry key="40951438" value="Dans les définitions de méthodes  " />
+              <entry key="411222476" value="Durées de vie  " />
+              <entry key="431804675" value="Restriction des références mutables  " />
+              <entry key="456611487" value="Description de la tâche  " />
+              <entry key="457176416" value="Enums  " />
+              <entry key="459088792" value="Macros" />
+              <entry key="466911224" value="Cloner et copier  " />
+              <entry key="467192666" value="Structures tuple  " />
+              <entry key="473216042" value="Correspondance de motifs  " />
+              <entry key="493564259" value="Inférence de type et annotation pour les fermetures  " />
+              <entry key="494773509" value="Concurrence à état partagé  " />
+              <entry key="500489820" value="Tâche : Erreurs personnalisées  " />
+              <entry key="500559553" value="Les règles des références  " />
+              <entry key="500996998" value="Vérification des paniques avec should_panic  " />
+              <entry key="509091490" value="Utiliser le raccourci d'initialisation de champ  " />
+              <entry key="509104223" value="Introduction  " />
+              <entry key="514899863" value="Créer un nouveau Vector  " />
+              <entry key="51522697" value="La durée de vie static  " />
+              <entry key="520953256" value="Tâche : Syntaxe des bornes de trait  " />
+              <entry key="521212377" value="Tâche : Implémenter une macro  " />
+              <entry key="523112973" value="Tâche : Livraison de Fruits  " />
+              <entry key="535993677" value="Valeurs Enum avec des données différentes  " />
+              <entry key="536180729" value="Navigation  " />
+              <entry key="540756642" value="Tâche : Supprimer les duplications par refactoring  " />
+              <entry key="554988674" value="Introduction  " />
+              <entry key="561540042" value="Tâche : Utiliser as  " />
+              <entry key="56206075" value="Traits en tant que paramètres  " />
+              <entry key="566586203" value="Utilisation de closures move avec les threads  " />
+              <entry key="567253858" value="Introduction  " />
+              <entry key="574915575" value="Tâche : Génériques dans les structures  " />
+              <entry key="588857367" value="Macros de type fonction" />
+              <entry key="59771808" value="Tâche : Convertir Fahrenheit en Celsius  " />
+              <entry key="602362760" value="Tables de Hachage et Propriété  " />
+              <entry key="602393854" value="Tâche : Imprimer les mois encore une fois  " />
+              <entry key="60722631" value="Tâche : Belle tranche  " />
+              <entry key="612842480" value="Tâche : Afficher les Mois  " />
+              <entry key="62649169" value="Tâche : Collection itérable  " />
+              <entry key="626830309" value="Raccourcis pour panic en cas d'erreur - unwrap et expect  " />
+              <entry key="632936712" value="Tâche : Parcourir un Vecteur  " />
+              <entry key="639883759" value="Tâche : License It  " />
+              <entry key="641308811" value="Référence vs push  " />
+              <entry key="64149064" value="Tâche : Introduire la refactorisation de variable  " />
+              <entry key="676636196" value="Booléens  " />
+              <entry key="677268551" value="Résumé  " />
+              <entry key="696225797" value="Introduction  " />
+              <entry key="697487380" value="Résumé  " />
+              <entry key="703690403" value="Introduction  " />
+              <entry key="712621824" value="Utiliser des bibliothèques externes  " />
+              <entry key="71460633" value="Résumé  " />
+              <entry key="71775849" value="Traits  " />
+              <entry key="718521888" value="Tâche : Couper une chaîne  " />
+              <entry key="726609420" value="Emprunter des valeurs avec des références  " />
+              <entry key="73167570" value="Exécution des tests  " />
+              <entry key="737300040" value="Calcul du plus grand nombre  " />
+              <entry key="742053261" value="Exposer des chemins avec le mot-clé pub  " />
+              <entry key="750069960" value="Tâche : Trouver une Somme  " />
+              <entry key="759957889" value="Canaux et transfert de propriété  " />
+              <entry key="767484406" value="Valeurs de retour et portée  " />
+              <entry key="798112871" value="Utiliser une trace de pile avec panic  " />
+              <entry key="801743039" value="Tâche : Ajouter des Conditions  " />
+              <entry key="80910339" value="Tâche : Erreurs avancées 2  " />
+              <entry key="809403826" value="Méthodes qui consomment l'itérateur  " />
+              <entry key="80983513" value="Le vérificateur d’emprunt  " />
+              <entry key="811789983" value="Paramètres de type générique, limites des traits et durées de vie ensemble  " />
+              <entry key="816380957" value="Structures  " />
+              <entry key="817483318" value="Fragments de code dupliqués  " />
+              <entry key="817935296" value="Tâche : Implémenter TryFrom  " />
+              <entry key="830300035" value="Introduction  " />
+              <entry key="839308691" value="Tâche : Délivrer des messages  " />
+              <entry key="84267066" value="Créer un nouveau thread avec spawn  " />
+              <entry key="858192685" value="Tâche : Calculer un Prix  " />
+              <entry key="871495868" value="Envoyer plusieurs valeurs et observer le récepteur en attente  " />
+              <entry key="884239708" value="Tâche : Combiner des traits  " />
+              <entry key="893902885" value="Tâche : Vous Voulez de la Glace ?  " />
+              <entry key="89815242" value="Vecteurs  " />
+              <entry key="904933" value="Tâche : Hello World  " />
+              <entry key="904934" value="Introduction  " />
+              <entry key="904935" value="Variables et mutabilité  " />
+              <entry key="904937" value="Constantes  " />
+              <entry key="904938" value="Masquage  " />
+              <entry key="904939" value="Tâche : Type de variable  " />
+              <entry key="904943" value="Tâche : Matin ou soir ?  " />
+              <entry key="904944" value="Tâche : Types de caractères  " />
+              <entry key="904945" value="Le Type Tableau  " />
+              <entry key="904946" value="Tâche : Créer un Tableau  " />
+              <entry key="904948" value="Tâche : Déstructurer un Tuple  " />
+              <entry key="904949" value="Tâche : Utiliser un Index de Tuple  " />
+              <entry key="904950" value="Introduction  " />
+              <entry key="904951" value="Déclarations et Expressions  " />
+              <entry key="904952" value="Tâche : Définir une Fonction  " />
+              <entry key="904953" value="Tâche : Annotation de Type d'un Paramètre  " />
+              <entry key="904954" value="Tâche : Passer un Argument  " />
+              <entry key="904955" value="Tâche : Type de Retour  " />
+              <entry key="904956" value="Tâche : Retourner une Valeur  " />
+              <entry key="904959" value="Introduction  " />
+              <entry key="904960" value="else if  " />
+              <entry key="904961" value="Répétition avec Boucles  " />
+              <entry key="904962" value="Tâche : Retourner le Plus Grand Nombre  " />
+              <entry key="904965" value="Introduction  " />
+              <entry key="904970" value="Introduction  " />
+              <entry key="904971" value="Chemins pour se référer à un élément dans l'arbre du module  " />
+              <entry key="904972" value="Amener des chemins dans la portée avec le mot-clé use  " />
+              <entry key="904973" value="Séparer les modules dans différents fichiers  " />
+              <entry key="904974" value="Tâche : Faire une saucisse  " />
+              <entry key="904975" value="Tâche : Manger des snacks  " />
+              <entry key="904977" value="Introduction  " />
+              <entry key="904978" value="Tâche : Appeler une macro  " />
+              <entry key="904979" value="Tâche : Déclarer une macro  " />
+              <entry key="904980" value="Tâche : Hors du module  " />
+              <entry key="904981" value="Tâche : Les branches des macros  " />
+              <entry key="904983" value="Introduction  " />
+              <entry key="904984" value="Tâche : Retourner une Chaîne  " />
+              <entry key="904985" value="Tâche : Découpage de Chaîne  " />
+              <entry key="904986" value="Tâche : Chaînes et &amp;str  " />
+              <entry key="904987" value="Introduction  " />
+              <entry key="904988" value="Erreurs récupérables avec Result  " />
+              <entry key="904990" value="Tâche : Retourner Result  " />
+              <entry key="904991" value="Tâche : Faire correspondre Result  " />
+              <entry key="904992" value="Tâche : Correspondance étendue avec Result  " />
+              <entry key="904993" value="Tâche : Erreurs multiples  " />
+              <entry key="904998" value="Tâche : Entier positif non nul  " />
+              <entry key="904999" value="Introduction  " />
+              <entry key="905000" value="Ajout de messages personnalisés d'échec  " />
+              <entry key="905001" value="Tâche : Jouer avec assert!  " />
+              <entry key="905002" value="Tâche : Jouer avec assert_eq!  " />
+              <entry key="905004" value="Tâche : Times Two  " />
+              <entry key="905005" value="Traitement d'une série d'éléments avec des itérateurs  " />
+              <entry key="905006" value="Introduction  " />
+              <entry key="905007" value="Tâche : Utiliser Arc  " />
+              <entry key="905009" value="Tâche : Gérer la division  " />
+              <entry key="905010" value="Tâche : Calculer une factorielle  " />
+              <entry key="905012" value="Introduction  " />
+              <entry key="905014" value="Tâche : Compter les travaux terminés  " />
+              <entry key="910674267" value="Tâche : Créer un Vector par vous-même  " />
+              <entry key="921255735" value="Utilisation des Mutex  " />
+              <entry key="927170804" value="Vérification des résultats avec la macro assert  " />
+              <entry key="943747377" value="Capturer des références ou déplacer la propriété  " />
+              <entry key="958003439" value="Le trait Iterator et la méthode next  " />
+              <entry key="972892025" value="Propriété des données de structure  " />
+              <entry key="974020808" value="Recevoir des valeurs  " />
+              <entry key="992829462" value="L'anatomie d'une fonction de test  " />
+              <entry key="995237923" value="Tâche : Déplacer, emprunter, muter ou quoi  " />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="translationVersions">
+      <map>
+        <entry key="French" value="2158" />
+      </map>
+    </option>
+  </component>
+</project>
